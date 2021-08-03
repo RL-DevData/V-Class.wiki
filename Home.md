@@ -8,18 +8,26 @@
 `pc.app.fire('SetPlaycanvasData','切换场景')` 在外观则切换到内饰,在内饰则切换到外观<br>
 
 ## 外观部分
+### 切换颜色
+`pc.app.fire('SetPlaycanvasData','水晶白')`<br>
+`pc.app.fire('SetPlaycanvasData','星辉银')`<br>
+`pc.app.fire('SetPlaycanvasData','石墨灰')`<br>
+`pc.app.fire('SetPlaycanvasData','青金蓝')`<br>
+`pc.app.fire('SetPlaycanvasData','曜石黑')`<br>
+> 切换后所有车型都会切换,不用单独设置.
+
 ### 切换轮胎
-`pc.app.fire('setEntity', '领航版双5辐')`<br>
-`pc.app.fire('setEntity', '领航版双10辐')`<br>
+`pc.app.fire('SetPlaycanvasData', '领航版双5辐')`<br>
+`pc.app.fire('SetPlaycanvasData', '领航版双10辐')`<br>
 
-`pc.app.fire('setEntity', '尊贵版5辐')`<br>
-`pc.app.fire('setEntity', '尊贵版双10辐')`<br>
+`pc.app.fire('SetPlaycanvasData', '尊贵版5辐')`<br>
+`pc.app.fire('SetPlaycanvasData', '尊贵版双10辐')`<br>
 
-`pc.app.fire('setEntity', '长轴距豪华版轮胎A')`<br>
-`pc.app.fire('setEntity', '长轴距豪华版轮胎B')`<br>
+`pc.app.fire('SetPlaycanvasData', '长轴距豪华版轮胎A')`<br>
+`pc.app.fire('SetPlaycanvasData', '长轴距豪华版轮胎B')`<br>
 
-`pc.app.fire('setEntity', '长轴距尊贵版轮胎A')`<br>
-`pc.app.fire('setEntity', '长轴距尊贵版轮胎B')`<br>
+`pc.app.fire('SetPlaycanvasData', '长轴距尊贵版轮胎A')`<br>
+`pc.app.fire('SetPlaycanvasData', '长轴距尊贵版轮胎B')`<br>
 > 注意这里没有做分类匹配,调用时需要根据当前车辆型号调整.
 
 
